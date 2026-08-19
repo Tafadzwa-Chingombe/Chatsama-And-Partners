@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — Chatsama &amp; Partners</title>
+<meta name="description" content="Get in touch with Chatsama & Partners — 3rd Floor Runhare House, Cnr 4th Street and Kwame Nkrumah Avenue, Harare, Zimbabwe." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="Chatsama &amp; Partners" class="logo__img">
+    </a>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="about.html" class="">About Us</a></li>
+        <li><a href="our-team.html" class="">Our Team</a></li>
+        <li><a href="attorneys.html" class="">Attorneys</a></li>
+        <li><a href="services.html" class="">Services</a></li>
+        <li><a href="case-study.html" class="">Case Study</a></li>
+        <li><a href="blog.html" class="">Blog</a></li>
+        <li><a href="contact.html" class="is-active">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="contact.html" class="btn btn--dark btn--sm" style="display:none;" id="header-cta">Let's Talk</a>
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+<div class="nav-drawer">
+  <div class="nav-drawer__top">
+    <a href="index.html" class="logo" style="color:#fff;">
+      <img src="images/logo.svg" alt="Chatsama &amp; Partners" class="logo__img">
+    </a>
+    <button class="nav-drawer__close" aria-label="Close menu">✕</button>
+  </div>
+  <ul class="nav-drawer__links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="our-team.html">Our Team</a></li>
+    <li><a href="attorneys.html">Attorneys</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="case-study.html">Case Study</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="btn btn--white nav-drawer__cta">Let's Talk</a>
+</div>
+
+<section class="page-hero">
+  <img src="images/contact-hero.jpg.jpg" alt="" class="page-hero__bg">
+  <div class="page-hero__scrim"></div>
+  <div class="container">
+    <div class="breadcrumb">Home / Contact</div>
+    <h1 class="page-hero__title">Contact</h1>
+  </div>
+</section>
+
+<section class="section section--offwhite">
+  <div class="container text-center" style="margin-bottom:56px;">
+    <div class="section-label" style="justify-content:center;display:inline-flex;">◆ Contact</div>
+    <h2 class="section-title section-title--center">Get in Touch with Us</h2>
+  </div>
+
+  <div class="container" style="max-width:1144px;">
+    <div class="contact-form-panel" style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;">
+      <div>
+        <h3>Contact Us</h3>
+        <h2 style="margin-bottom:24px;">Get in Touch</h2>
+        <form class="cw-form" method="POST" action="php/contact-handler.php" novalidate>
+          <div class="cw-hp" aria-hidden="true">
+            <label for="ct-website">Website</label>
+            <input type="text" id="ct-website" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+          <div class="cw-field" data-required>
+            <input type="text" id="ct-name" name="name" placeholder="Name" />
+            <div class="cw-error-msg"></div>
+          </div>
+          <div class="cw-field" data-required>
+            <input type="email" id="ct-email" name="email" placeholder="Email Address" />
+            <div class="cw-error-msg"></div>
+          </div>
+          <div class="cw-field" data-required>
+            <textarea id="ct-message" name="message" placeholder="Message"></textarea>
+            <div class="cw-error-msg"></div>
+          </div>
+          <button type="submit" class="btn btn--white">Send Message</button>
+          <div class="cw-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+      <img src="images/contact-form.jpg.jpg" alt="" class="photo-placeholder--dark" style="aspect-ratio:4/3;">
+    </div>
+
+    <div class="contact-info-row">
+      <div class="contact-info-item">
+        <h4>Phone Number</h4>
+        <p><a href="tel:+263719751390">+263 71 975 1390</a></p>
+      </div>
+      <div class="contact-info-item">
+        <h4>Email</h4>
+        <p><a href="mailto:chatsamaandpartners@gmail.com">chatsamaandpartners@gmail.com</a></p>
+      </div>
+      <div class="contact-info-item">
+        <h4>Location</h4>
+        <p>3rd Floor Runhare House, Cnr 4th Street and Kwame Nkrumah Avenue, Harare, Zimbabwe</p>
+      </div>
+    </div>
+
+    <iframe
+      class="map-placeholder"
+      style="width:100%;border:0;"
+      src="https://maps.google.com/maps?q=Runhare%20House%2C%204th%20Street%2C%20Harare%2C%20Zimbabwe&t=&z=15&ie=UTF8&iwloc=&output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="Chatsama & Partners location">
+    </iframe>
+  </div>
+</section>
+
+<section class="newsletter">
+      <img src="images/contact-newsletter.jpg.jpg" alt="" class="newsletter__bg">
+    <div class="newsletter__scrim"></div>
+    <div class="container">
+    <h2>Subscribe For Newsletter</h2>
+    <form class="cw-newsletter-form" method="POST" action="php/newsletter-handler.php" novalidate>
+      <div class="cw-hp" aria-hidden="true">
+        <label for="nl-website">Website</label>
+        <input type="text" id="nl-website" name="website" tabindex="-1" autocomplete="off" />
+      </div>
+      <input type="email" name="email" placeholder="Enter Your Email Address" required aria-label="Email address" />
+      <button type="submit" class="btn btn--gold">Subscribe</button>
+    </form>
+    <div class="cw-status" role="status" aria-live="polite" style="margin-top:16px;text-align:center;"></div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="color:#fff;margin-bottom:20px;">
+          <img src="images/logo.svg" alt="Chatsama &amp; Partners" class="logo__img">
+        </a>
+        <p>Chatsama &amp; Partners herein referred to as the law firm was established in terms of the Legal Practitioners Act Chapter 27:07 in April 2014.</p>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul class="footer-services">
+          <li>Conveyancing</li>
+          <li>Notary Public</li>
+          <li>Family law</li>
+          <li>Commercial Law</li>
+        </ul>
+      </div>
+
+      <div class="footer-hours">
+        <h4>Open Hours</h4>
+        <p>Monday - Friday</p>
+        <p>8.00 AM – 5.00 PM</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 Chatsama &amp; Partners. All Rights Reserved.
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script src="forms.js"></script>
+</body>
+</html>

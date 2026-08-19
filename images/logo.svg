@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="cpLogoTitle">
+  <title id="cpLogoTitle">Chatsama &amp; Partners</title>
+  <rect x="0" y="0" width="300" height="300" rx="14" fill="#132b51"/>
+
+  <!-- Scales of justice -->
+  <g fill="none" stroke="#ebdf97" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="150" cy="34" r="9"/>
+    <line x1="150" y1="43" x2="150" y2="98"/>
+    <line x1="88" y1="98" x2="212" y2="98"/>
+    <line x1="150" y1="98" x2="150" y2="128"/>
+    <!-- left pan -->
+    <line x1="88" y1="98" x2="58" y2="138"/>
+    <line x1="88" y1="98" x2="118" y2="138"/>
+    <path d="M55 138 Q88 156 121 138"/>
+    <!-- right pan -->
+    <line x1="212" y1="98" x2="182" y2="138"/>
+    <line x1="212" y1="98" x2="242" y2="138"/>
+    <path d="M179 138 Q212 156 245 138"/>
+  </g>
+  <circle cx="150" cy="132" r="4" fill="#ebdf97"/>
+
+  <!-- Name banner -->
+  <rect x="34" y="172" width="232" height="46" rx="4" fill="#fdfbf3"/>
+  <text x="150" y="200" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-weight="700" font-size="17" letter-spacing="1" fill="#132b51">CHATSAMA &amp; PARTNERS</text>
+
+  <!-- Star accent -->
+  <polygon points="150.0,251.0 153.5,260.1 163.3,260.7 155.7,266.9 158.2,276.3 150.0,271.0 141.8,276.3 144.3,266.9 136.7,260.7 146.5,260.1" fill="#ebdf97"/>
+</svg>
